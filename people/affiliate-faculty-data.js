@@ -66,7 +66,7 @@ window.DSCL_AFFILIATE_FACULTY = [
     location: "Vancouver, BC, Canada",
     initials: "AG",
     tags: ["Digital Transformation", "Project Management", "Business Analytics"],
-    email: "andrew_gemino@sfu.ca",
+    email: "gemino@sfu.ca",
     profileUrl: "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=AndrewGemino",
     photo: "../assets/people/andrew-gemino.jpg",
     photoAlt: "Dr. Andrew Gemino"
