@@ -53,6 +53,24 @@ window.DSCL_AFFILIATE_FACULTY = [
     photo: "../assets/people/fred-popowich.png",
     photoAlt: "Dr. Fred Popowich"
   },
+  {
+    id: "andrew-gemino",
+    group: "sfu",
+    prefix: "Dr.",
+    name: "Andrew Gemino",
+    credentials: "PhD",
+    title: "Beedie Professor",
+    unit: "Management Information Systems · Innovation and Entrepreneurship",
+    school: "Beedie School of Business",
+    university: "Simon Fraser University",
+    location: "Vancouver, BC, Canada",
+    initials: "AG",
+    tags: ["Digital Transformation", "Project Management", "Business Analytics"],
+    email: "andrew_gemino@sfu.ca",
+    profileUrl: "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=AndrewGemino",
+    photo: "../assets/people/andrew-gemino.jpg",
+    photoAlt: "Dr. Andrew Gemino"
+  },
   // ===== SFU AFFILIATE FACULTY — END =====
 
   // ===== OTHER UNIVERSITIES — START =====
