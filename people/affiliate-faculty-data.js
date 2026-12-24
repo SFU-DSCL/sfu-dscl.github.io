@@ -6,7 +6,8 @@
  * 2. Give it a unique `id`.
  * 3. Use `group: "sfu"` for SFU or `group: "other"` for another university.
  * 4. Replace the simple fields: name, title, unit, school, university, location, and tags.
- * 5. Optional: add prefix, pronouns, credentials, email, phone, profileUrl, profileLabel, and photo.
+ *    Use the person's name alone for the heading and their position for the title.
+ * 5. Optional: add email, phone, profileUrl, profileLabel, and photo.
  *    `photo` can be a full web address or a path relative to this page,
  *    for example: "../assets/people/jane-doe.jpg".
  *
@@ -18,10 +19,7 @@ window.DSCL_AFFILIATE_FACULTY = [
   {
     id: "feyza-g-sahinyazan",
     group: "sfu",
-    prefix: "Dr.",
     name: "Feyza G. Sahinyazan",
-    pronouns: "she/her",
-    credentials: "",
     title: "Associate Professor",
     unit: "Technology & Operations Management · Business & Society",
     school: "Beedie School of Business",
@@ -31,15 +29,12 @@ window.DSCL_AFFILIATE_FACULTY = [
     tags: ["Technology & Operations Management", "Business & Society"],
     email: "feyza_sahinyazan@sfu.ca",
     profileUrl: "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=FeyzaSahinyazan",
-    photo: "../assets/people/feyza-g-sahinyazan.jpg",
-    photoAlt: "Dr. Feyza G. Sahinyazan"
+    photo: "../assets/people/feyza-g-sahinyazan.jpg"
   },
   {
     id: "fred-popowich",
     group: "sfu",
-    prefix: "Dr.",
     name: "Fred Popowich",
-    credentials: "PhD",
     title: "Scientific Director",
     unit: "SFU’s Big Data Hub",
     school: "School of Computing Science",
@@ -50,15 +45,12 @@ window.DSCL_AFFILIATE_FACULTY = [
     email: "popowich@sfu.ca",
     profileUrl: "https://www.sfu.ca/big-data",
     profileLabel: "SFU Big Data Hub →",
-    photo: "../assets/people/fred-popowich.png",
-    photoAlt: "Dr. Fred Popowich"
+    photo: "../assets/people/fred-popowich.png"
   },
   {
     id: "andrew-gemino",
     group: "sfu",
-    prefix: "Dr.",
     name: "Andrew Gemino",
-    credentials: "PhD",
     title: "Beedie Professor",
     unit: "Management Information Systems · Innovation and Entrepreneurship",
     school: "Beedie School of Business",
@@ -68,8 +60,7 @@ window.DSCL_AFFILIATE_FACULTY = [
     tags: ["Digital Transformation", "Project Management", "Business Analytics"],
     email: "gemino@sfu.ca",
     profileUrl: "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=AndrewGemino",
-    photo: "../assets/people/andrew-gemino.jpg",
-    photoAlt: "Dr. Andrew Gemino"
+    photo: "../assets/people/andrew-gemino.jpg"
   },
   // ===== SFU AFFILIATE FACULTY — END =====
 
@@ -78,7 +69,6 @@ window.DSCL_AFFILIATE_FACULTY = [
     id: "samuel-stephen-roscoe",
     group: "other",
     name: "Samuel Stephen Roscoe",
-    credentials: "",
     title: "Assistant Professor of Teaching",
     unit: "Department of Curriculum & Pedagogy",
     school: "Faculty of Education",
@@ -88,14 +78,12 @@ window.DSCL_AFFILIATE_FACULTY = [
     tags: ["Supply Chain Management", "Business Education"],
     email: "s.roscoe@ubc.ca",
     profileUrl: "https://edcp.educ.ubc.ca/samuel-roscoe/",
-    photo: "../assets/people/samuel-stephen-roscoe.jpg",
-    photoAlt: "Samuel Stephen Roscoe"
+    photo: "../assets/people/samuel-stephen-roscoe.jpg"
   },
   {
     id: "stuart-milligan",
     group: "other",
     name: "Stuart Milligan",
-    credentials: "",
     title: "Associate Teaching Professor",
     unit: "Management, Information and Supply Chain",
     school: "Bob Gaglardi School of Business and Economics",
@@ -105,8 +93,7 @@ window.DSCL_AFFILIATE_FACULTY = [
     tags: ["Supply Chain Management"],
     email: "smilligan@tru.ca",
     profileUrl: "https://www.tru.ca/gaglardi/faculty/management.html",
-    photo: "../assets/people/stuart-milligan.jpg",
-    photoAlt: "Stuart Milligan"
+    photo: "../assets/people/stuart-milligan.jpg"
   }
   // ===== OTHER UNIVERSITIES — END =====
 ];

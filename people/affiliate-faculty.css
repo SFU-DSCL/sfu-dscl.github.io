@@ -176,13 +176,6 @@
   text-transform: uppercase;
 }
 .faculty-card h3 { overflow-wrap: anywhere; }
-.faculty-pronouns {
-  color: var(--muted);
-  font-size: 0.76em;
-  font-weight: 600;
-  letter-spacing: 0;
-  white-space: nowrap;
-}
 .faculty-title { margin: 0; color: var(--ink); font-weight: 700; }
 .faculty-unit { margin: 6px 0 0; color: var(--muted); font-style: italic; }
 .faculty-school {

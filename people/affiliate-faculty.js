@@ -50,7 +50,7 @@
     if (member.photo) {
       const photo = document.createElement("img");
       photo.src = member.photo;
-      photo.alt = member.photoAlt || `Portrait of ${member.name}`;
+      photo.alt = member.name;
       photo.loading = "lazy";
       photo.width = 82;
       photo.height = 82;
@@ -62,19 +62,9 @@
     }
 
     const identity = document.createElement("div");
-    const nameWithPrefix = [member.prefix, member.name].filter(Boolean).join(" ");
-    const displayName = member.credentials
-      ? `${nameWithPrefix}, ${member.credentials}`
-      : nameWithPrefix;
-    const nameHeading = textElement("h3", "", displayName);
-    if (member.pronouns) {
-      nameHeading.append(
-        textElement("span", "faculty-pronouns", ` (${member.pronouns})`)
-      );
-    }
     identity.append(
       textElement("p", "faculty-university", member.university),
-      nameHeading
+      textElement("h3", "", member.name)
     );
     top.append(avatar, identity);
     card.append(top);
@@ -155,10 +145,7 @@
     const selectedUniversity = universityFilter.value;
     const visibleMembers = members.filter((member) => {
       const searchableText = [
-        member.prefix,
         member.name,
-        member.pronouns,
-        member.credentials,
         member.title,
         member.unit,
         member.school,
